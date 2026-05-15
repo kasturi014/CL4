@@ -1,0 +1,78 @@
+Practical 1: Import Data from Different Sources
+🎯 Aim
+
+To import data from different data sources such as Excel, SQL Server, and Oracle into a target system using ETL tools.
+
+🛠 Tools Required
+Microsoft Excel
+SQL Server
+Power BI
+📘 Procedure
+Open Power BI Desktop.
+Click Get Data.
+Select data source:
+Excel
+SQL Server
+Oracle Database
+Browse and select dataset.
+Load data into Power BI.
+Verify imported tables.
+✅ Result
+
+Data from multiple sources was successfully imported into the target system.
+
+Practical 2: Data Visualization using ETL Process
+🎯 Aim
+
+To perform data visualization after Extraction, Transformation, and Loading process.
+
+🛠 Tools Required
+Power BI
+📘 Procedure
+Import dataset into Power BI.
+Clean data using Power Query:
+Remove null values
+Rename columns
+Change data types
+Load transformed data.
+Create visualizations:
+Bar Chart
+Pie Chart
+Line Graph
+KPI Cards
+Generate dashboard.
+📊 Sample Visualizations
+Sales by Region
+Monthly Revenue Trend
+Product Category Analysis
+✅ Result
+
+Data visualization dashboard was created successfully using ETL process.
+
+Practical 3: Construct Database using ETL Process
+🎯 Aim
+
+To perform ETL operations and construct database in SQL Server / Power BI.
+
+🛠 Tools Required
+SQL Server
+Power BI
+📘 Procedure
+Extract data from CSV/Excel files.
+Transform data:
+Remove duplicates
+Handle missing values
+Normalize columns
+Create database in SQL Server.
+Load transformed data into database tables.
+Connect Power BI to SQL Server database.
+🗄 Sample SQL Query
+CREATE TABLE Employee (
+    EmpID INT PRIMARY KEY,
+    Name VARCHAR(50),
+    Department VARCHAR(50),
+    Salary FLOAT
+);
+✅ Result
+
+Database was successfully constructed using ETL process.
